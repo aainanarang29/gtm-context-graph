@@ -1,6 +1,6 @@
 ---
 name: event-playbook
-description: Choose B2B conferences and book meetings before the show, using an event scoring tracker and a 9-source pre-event pipeline plan from a track record of 4 events, ~$2M pipeline on ~$30K spend. Use when shortlisting events, planning a booth or side dinner, building pre-event outreach, or setting event KPIs.
+description: Choose B2B conferences and book meetings before the show, using an event scoring tracker and a 9-source pre-event pipeline plan from a track record of 4 events and a seven-figure pipeline. Use when shortlisting events, planning a booth or side dinner, building pre-event outreach, or setting event KPIs.
 ---
 
 # Event playbook
