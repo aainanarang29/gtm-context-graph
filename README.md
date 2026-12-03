@@ -1,4 +1,4 @@
-# GTM context pack: webinars and events
+# GTM context graph: webinars and events
 
 Context files, decision logs and Claude skills from two channels I run as a B2B marketer: webinars and events.
 
@@ -22,7 +22,7 @@ Each playbook folder has three files:
 
 Data tells an AI what happened. It doesn't tell it why.
 
-That gap is the idea behind context graphs, the thing ZoomInfo built GTM One around. A context graph captures decision traces: what was decided, under which constraints, and by whom. This pack is a hand-built version of that for two channels.
+That gap is the idea behind context graphs, the thing ZoomInfo built GTM One around. A context graph captures decision traces: what was decided, under which constraints, and by whom. This repo is a hand-built version of that for two channels.
 
 The full explainer is in [`context-graphs-for-gtm.md`](context-graphs-for-gtm.md).
 
