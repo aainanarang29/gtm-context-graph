@@ -3,7 +3,7 @@
 ## Track record
 
 - 4 events worked on.
-- About $2M in pipeline on about $30K of spend.
+- Together they generated a seven-figure pipeline.
 
 ## How I choose events
 
